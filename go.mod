@@ -9,7 +9,7 @@ require (
 	k8s.io/apimachinery v0.37.3
 	k8s.io/cli-runtime v0.37.3
 	k8s.io/client-go v0.37.3
-	k8s.io/metrics v0.37.2
+	k8s.io/metrics v0.37.3
 	sigs.k8s.io/yaml v1.6.0
 )
 
