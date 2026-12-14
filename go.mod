@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/mark3labs/mcp-go v1.6.0
-	helm.sh/helm/v3 v3.22.1
+	helm.sh/helm/v3 v3.22.2
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
 	k8s.io/cli-runtime v0.37.3
